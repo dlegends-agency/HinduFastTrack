@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="lotusGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f08c2e"/>
+      <stop offset="55%" stop-color="#c23b22"/>
+      <stop offset="100%" stop-color="#c9a227"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#140e0b"/>
+  <circle cx="32" cy="32" r="28" stroke="url(#lotusGrad)" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <!-- Lotus petals -->
+  <ellipse cx="32" cy="22" rx="6" ry="12" fill="url(#lotusGrad)" opacity="0.9"/>
+  <ellipse cx="32" cy="22" rx="6" ry="12" fill="url(#lotusGrad)" opacity="0.9" transform="rotate(45 32 32)"/>
+  <ellipse cx="32" cy="22" rx="6" ry="12" fill="url(#lotusGrad)" opacity="0.9" transform="rotate(90 32 32)"/>
+  <ellipse cx="32" cy="22" rx="6" ry="12" fill="url(#lotusGrad)" opacity="0.9" transform="rotate(135 32 32)"/>
+  <ellipse cx="32" cy="22" rx="6" ry="12" fill="url(#lotusGrad)" opacity="0.7" transform="rotate(180 32 32)"/>
+  <ellipse cx="32" cy="22" rx="6" ry="12" fill="url(#lotusGrad)" opacity="0.7" transform="rotate(225 32 32)"/>
+  <ellipse cx="32" cy="22" rx="6" ry="12" fill="url(#lotusGrad)" opacity="0.7" transform="rotate(270 32 32)"/>
+  <ellipse cx="32" cy="22" rx="6" ry="12" fill="url(#lotusGrad)" opacity="0.7" transform="rotate(315 32 32)"/>
+  <circle cx="32" cy="32" r="5" fill="#c9a227"/>
+  <text x="32" y="48" text-anchor="middle" fill="url(#lotusGrad)" font-family="Georgia, serif" font-size="7" font-weight="700">HFT</text>
+</svg>

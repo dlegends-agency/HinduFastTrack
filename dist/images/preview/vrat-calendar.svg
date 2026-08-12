@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a100a"/>
+      <stop offset="45%" stop-color="#2a160c"/>
+      <stop offset="100%" stop-color="#3d1f0f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 280) rotate(90) scale(420 480)">
+      <stop stop-color="#f08c2e" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#f08c2e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(900 620) rotate(90) scale(380 420)">
+      <stop stop-color="#c23b22" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#c23b22" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#glow)"/>
+  <rect width="1200" height="900" fill="url(#glow2)"/>
+  <g opacity="0.18" stroke="#faf6f0" stroke-width="1.5">
+    <circle cx="620" cy="420" r="180"/>
+    <circle cx="620" cy="420" r="260"/>
+    <circle cx="620" cy="420" r="340"/>
+  </g>
+  <g transform="translate(470 280)">
+    <path d="M150 40c18 48 18 96 0 144-18-48-18-96 0-144z" fill="#f08c2e" opacity="0.9"/>
+    <path d="M150 40c-48 18-96 18-144 0 48-18 96-18 144 0z" fill="#c9a227" opacity="0.85"/>
+    <path d="M150 184c-48-18-96-18-144 0 48 18 96 18 144 0z" fill="#c23b22" opacity="0.8"/>
+    <path d="M40 112c48-18 96-18 144 0-48 18-96 18-144 0z" fill="#e07a1f" opacity="0.75"/>
+    <circle cx="150" cy="112" r="22" fill="#faf6f0" opacity="0.9"/>
+  </g>
+  <g fill="#faf6f0" opacity="0.12">
+    <rect x="120" y="620" width="180" height="120" rx="24"/>
+    <rect x="340" y="650" width="160" height="90" rx="20"/>
+    <rect x="540" y="630" width="200" height="110" rx="24"/>
+    <rect x="780" y="660" width="150" height="80" rx="18"/>
+  </g>
+</svg>
