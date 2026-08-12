@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <rect width="200" height="60" rx="8" fill="#1c1410"/>
+  <rect x="1" y="1" width="198" height="58" rx="7" fill="none" stroke="#444" stroke-width="1"/>
+  <text x="16" y="22" fill="#fff" font-family="system-ui,sans-serif" font-size="9" font-weight="400">Download on the</text>
+  <text x="16" y="42" fill="#fff" font-family="system-ui,sans-serif" font-size="16" font-weight="700">App Store</text>
+  <path d="M162 38 C162 38 148 32 148 30 C148 28 162 22 162 22 C162 22 168 24 168 30 C168 36 162 38 162 38 Z" fill="#fff"/>
+  <path d="M148 30 L155 26 L155 34 Z" fill="#1c1410"/>
+</svg>

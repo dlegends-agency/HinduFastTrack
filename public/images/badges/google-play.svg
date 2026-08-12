@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <rect width="200" height="60" rx="8" fill="#1c1410"/>
+  <rect x="1" y="1" width="198" height="58" rx="7" fill="none" stroke="#444" stroke-width="1"/>
+  <text x="16" y="22" fill="#fff" font-family="system-ui,sans-serif" font-size="9" font-weight="400">GET IT ON</text>
+  <text x="16" y="42" fill="#fff" font-family="system-ui,sans-serif" font-size="16" font-weight="700">Google Play</text>
+  <path d="M168 30 L148 18 L148 42 Z" fill="#34a853"/>
+  <path d="M148 18 L158 30 L148 30 Z" fill="#ea4335"/>
+  <path d="M158 30 L168 30 L148 42 Z" fill="#fbbc04"/>
+  <path d="M148 30 L158 30 L148 18 Z" fill="#4285f4"/>
+</svg>
