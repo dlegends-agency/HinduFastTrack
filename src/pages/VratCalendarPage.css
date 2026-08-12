@@ -1,0 +1,193 @@
+.calendar-page {
+  min-height: 100vh;
+  background: var(--section-bg);
+  padding-bottom: 64px;
+}
+
+.calendar-hero {
+  padding: calc(var(--header-height) + 48px) 0 40px;
+  text-align: center;
+}
+
+.calendar-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 12px 0 16px;
+}
+
+.calendar-hero-desc {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  max-width: 560px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.calendar-body {
+  max-width: 800px;
+}
+
+.calendar-months {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 36px;
+}
+
+.calendar-month-btn {
+  padding: 10px 16px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-full);
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
+}
+
+.calendar-month-btn:hover {
+  border-color: var(--card-border-hover);
+  color: var(--text-primary);
+}
+
+.calendar-month-btn.active {
+  background: var(--gradient);
+  color: #fff;
+  border-color: transparent;
+}
+
+.calendar-list-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.calendar-list-header h2 {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.calendar-list-header span {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.calendar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.calendar-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 20px;
+  align-items: center;
+  padding: 20px 24px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--transition), transform var(--transition);
+}
+
+.calendar-item:hover {
+  border-color: var(--card-border-hover);
+  transform: translateY(-2px);
+}
+
+.calendar-item-date {
+  text-align: center;
+  min-width: 48px;
+}
+
+.calendar-item-date strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--saffron);
+  line-height: 1;
+}
+
+.calendar-item-date span {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.calendar-item-body h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.calendar-paksha {
+  display: inline-block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-right: 8px;
+}
+
+.calendar-notes {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.calendar-fast-type {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.calendar-fast-type--phalahar {
+  background: rgba(232, 200, 106, 0.14);
+  color: var(--saffron);
+}
+
+.calendar-fast-type--nirjala {
+  background: rgba(232, 93, 58, 0.14);
+  color: var(--vermillion);
+}
+
+.calendar-fast-type--partial {
+  background: rgba(201, 162, 39, 0.14);
+  color: var(--gold);
+}
+
+.calendar-empty {
+  text-align: center;
+  padding: 48px 24px;
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+  background: var(--card-bg);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-lg);
+}
+
+@media (max-width: 640px) {
+  .calendar-item {
+    grid-template-columns: auto 1fr;
+    gap: 16px;
+  }
+
+  .calendar-fast-type {
+    grid-column: 2;
+    justify-self: start;
+  }
+}

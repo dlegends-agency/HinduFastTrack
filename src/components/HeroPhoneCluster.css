@@ -1,0 +1,60 @@
+.hero-phone-cluster {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(12px, 2vw, 24px);
+  width: min(100%, 920px);
+  margin: 0 auto;
+  filter: drop-shadow(0 32px 64px rgba(0, 0, 0, 0.55));
+}
+
+.hero-phone {
+  flex-shrink: 0;
+}
+
+.hero-phone--left,
+.hero-phone--right {
+  transform: translateY(48px) scale(0.88);
+  opacity: 0.92;
+}
+
+.hero-phone--left {
+  transform: translateY(56px) scale(0.86) rotate(-6deg);
+}
+
+.hero-phone--right {
+  transform: translateY(56px) scale(0.86) rotate(6deg);
+}
+
+.hero-phone--center .phone-frame {
+  width: min(260px, 28vw);
+}
+
+.hero-phone--left .phone-frame,
+.hero-phone--right .phone-frame {
+  width: min(210px, 22vw);
+}
+
+.hero-phone--left .phone-screen,
+.hero-phone--right .phone-screen {
+  min-height: 360px;
+}
+
+.hero-phone--center .phone-screen {
+  min-height: 440px;
+}
+
+@media (max-width: 640px) {
+  .hero-phone--left,
+  .hero-phone--right {
+    display: none;
+  }
+
+  .hero-phone--center .phone-frame {
+    width: min(220px, 70vw);
+  }
+
+  .hero-phone--center .phone-screen {
+    min-height: 380px;
+  }
+}

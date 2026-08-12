@@ -1,0 +1,52 @@
+.download-cta {
+  padding: 100px 0;
+}
+
+.download-cta-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.download-cta-content .section-subtitle {
+  margin-bottom: 28px;
+}
+
+.download-cta-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.download-cta-image {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.45));
+}
+
+@media (max-width: 768px) {
+  .download-cta-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .download-cta-content .section-subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .download-cta-content .store-badges {
+    justify-content: center;
+  }
+
+  .download-cta-image {
+    max-width: 420px;
+  }
+
+  .download-cta {
+    padding: 64px 0;
+  }
+}
