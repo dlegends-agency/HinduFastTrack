@@ -1,3 +1,4 @@
+import AppDataDisclosure from '../components/AppDataDisclosure'
 import { Link } from 'react-router-dom'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
@@ -24,7 +25,7 @@ export default function PrivacyPolicyPage() {
         <section className="legal-hero">
           <div className="container">
             <h1>Privacy Policy</h1>
-            <p className="legal-updated">Updated: August 5, 2026</p>
+            <p className="legal-updated">Updated: December 22, 2026</p>
           </div>
         </section>
 
@@ -72,6 +73,8 @@ export default function PrivacyPolicyPage() {
               deletion of your account data by contacting us at{' '}
               <a href="mailto:support@hindufasttrack.com">support@hindufasttrack.com</a>.
             </p>
+
+            <AppDataDisclosure />
 
             <h2>Contact Us</h2>
             <p>

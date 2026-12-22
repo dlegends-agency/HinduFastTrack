@@ -63,8 +63,8 @@
   --header-toggle-icon: #f5eef8;
   --float-card-bg: rgba(28, 20, 48, 0.9);
   --float-card-border: rgba(255, 255, 255, 0.08);
-  --float-label-color: rgba(245, 238, 248, 0.45);
-  --float-sub-color: rgba(245, 238, 248, 0.35);
+  --float-label-color: #f5eef8;
+  --float-sub-color: rgba(245, 238, 248, 0.72);
   --timeline-section-bg: var(--section-bg);
   --timeline-panel-bg: rgba(255, 255, 255, 0.04);
   --timeline-bar-track: rgba(255, 255, 255, 0.1);
@@ -72,7 +72,7 @@
   --timeline-marker-border: #0d0818;
   --timeline-thumb-bg: #1c1430;
   --footer-text: rgba(245, 238, 248, 0.55);
-  --footer-text-muted: rgba(245, 238, 248, 0.35);
+  --footer-text-muted: rgba(245, 238, 248, 0.72);
   --footer-border: rgba(255, 255, 255, 0.06);
   --footer-heading: #f5eef8;
   --hero-glow-1: rgba(107, 63, 160, 0.38);
@@ -118,7 +118,7 @@
   --header-toggle-icon: #1a1228;
   --float-card-bg: rgba(255, 255, 255, 0.96);
   --float-card-border: #e4dcec;
-  --float-label-color: #6b5d72;
+  --float-label-color: #574a5e;
   --float-sub-color: #9a8ba3;
   --timeline-section-bg: var(--section-bg);
   --timeline-panel-bg: #ffffff;
@@ -127,7 +127,7 @@
   --timeline-marker-border: #ffffff;
   --timeline-thumb-bg: #ffffff;
   --footer-text: #6b5d72;
-  --footer-text-muted: #9a8ba3;
+  --footer-text-muted: #6b5a75;
   --footer-border: #e4dcec;
   --footer-heading: #1a1228;
   --hero-glow-1: rgba(107, 63, 160, 0.14);
