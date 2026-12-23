@@ -1,4 +1,4 @@
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { BrowserRouter, Route, Routes, Navigate } from 'react-router-dom'
 import HomePage from './pages/HomePage'
 import VratCalendarPage from './pages/VratCalendarPage'
 import FastingGuidePage from './pages/FastingGuidePage'
@@ -23,6 +23,8 @@ export default function App() {
         <Route path="/terms-and-conditions" element={<TermsConditionsPage />} />
         <Route path="/report-audit" element={<ReportAuditPage />} />
         <Route path="/report-audit/" element={<ReportAuditPage />} />
+        {/* Unknown URLs used to render a blank page; send them home instead. */}
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
   )

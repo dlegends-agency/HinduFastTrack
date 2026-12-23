@@ -70,13 +70,13 @@ export default function PrivacyPolicyPage() {
             <p>
               You can manage notification preferences in the app settings. You may request
               deletion of your account data by contacting us at{' '}
-              <a href="mailto:support@hindufasttrack.com">support@hindufasttrack.com</a>.
+              <a href="mailto:team@digitallegendsagency.com">team@digitallegendsagency.com</a>.
             </p>
 
             <h2>Contact Us</h2>
             <p>
               For privacy-related questions, contact{' '}
-              <a href="mailto:support@hindufasttrack.com">support@hindufasttrack.com</a>.
+              <a href="mailto:team@digitallegendsagency.com">team@digitallegendsagency.com</a>.
             </p>
 
             <Link to="/" className="legal-back">

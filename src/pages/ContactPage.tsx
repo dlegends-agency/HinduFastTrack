@@ -5,6 +5,7 @@ import Footer from '../components/Footer'
 import PageMeta from '../components/PageMeta'
 import { pageMeta } from '../data/pageMeta'
 import { contactSchema } from '../data/schema'
+import { CONTACT_EMAIL } from '../data/site'
 import './ContactPage.css'
 
 export default function ContactPage() {
@@ -16,6 +17,17 @@ export default function ContactPage() {
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    // Previously this only flipped `submitted`, so every message was silently
+    // discarded while the visitor was told it had been received. There is no
+    // form backend, so hand the message to the visitor's mail client, as the
+    // sister sites do.
+    const subject = encodeURIComponent(
+      `HinduFastTrack ${topic} inquiry from ${name.trim() || 'website visitor'}`,
+    )
+    const body = encodeURIComponent(
+      `Name: ${name.trim()}\nEmail: ${email.trim()}\nTopic: ${topic}\n\n${message.trim()}`,
+    )
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`
     setSubmitted(true)
   }
 
@@ -52,7 +64,7 @@ export default function ContactPage() {
               <div className="contact-channels">
                 <div className="contact-channel">
                   <span>Email</span>
-                  <a href="mailto:support@hindufasttrack.com">support@hindufasttrack.com</a>
+                  <a href="mailto:team@digitallegendsagency.com">team@digitallegendsagency.com</a>
                 </div>
                 <div className="contact-channel">
                   <span>Hours</span>
@@ -71,8 +83,9 @@ export default function ContactPage() {
 
               {submitted ? (
                 <div className="contact-success" role="status">
-                  Thank you{name ? `, ${name}` : ''}. Your message has been received.
-                  We&apos;ll reply to {email || 'your email'} soon.
+                  Thank you{name ? `, ${name}` : ''}. Your email app should have opened with
+                  your message — press send there. If it didn&apos;t, write to us at{' '}
+                  <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
                 </div>
               ) : (
                 <form className="contact-form" onSubmit={handleSubmit}>

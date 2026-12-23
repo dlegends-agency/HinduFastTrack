@@ -80,7 +80,7 @@ export default function TermsConditionsPage() {
             <h2>Contact</h2>
             <p>
               Questions about these terms? Email{' '}
-              <a href="mailto:support@hindufasttrack.com">support@hindufasttrack.com</a>.
+              <a href="mailto:team@digitallegendsagency.com">team@digitallegendsagency.com</a>.
             </p>
 
             <Link to="/" className="legal-back">
