@@ -20,7 +20,7 @@ function charNote(n: number, limit: number) {
 }
 
 const SITE = 'https://hindufast.com'
-const UPDATED = '12 August 2026'
+const UPDATED = '30 December 2026'
 const PAGE_COUNT = 13
 
 const baselineIssues = [
@@ -675,7 +675,7 @@ export default function ReportAuditPage() {
                 </div>
                 <div>
                   <dt>Email</dt>
-                  <dd>support@hindufasttrack.com</dd>
+                  <dd>team@digitallegendsagency.com</dd>
                 </div>
                 <div>
                   <dt>sameAs</dt>

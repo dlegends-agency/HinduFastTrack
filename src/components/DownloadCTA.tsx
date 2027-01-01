@@ -7,13 +7,17 @@ export default function DownloadCTA() {
     <section id="download" className="download-cta section-dark">
       <div className="container download-cta-inner">
         <ScrollReveal className="download-cta-content">
-          <span className="section-label">Begin your practice</span>
+          <span className="section-label">Free on iOS &amp; Android</span>
           <h2 className="section-title">
-            Download the app and never miss a sacred vrat again.
+            Wake Up Ready Before Sunrise. <em>Keep Every Sacred Vrat</em>.
           </h2>
           <p className="section-subtitle">
-            Get your personalized vrat calendar, fast type guide, parana reminders,
-            and consistency tracker — all in one app.
+            You&apos;re probably thinking you don&apos;t need another noisy app crowding
+            your screen. Here&apos;s the good news: when you{' '}
+            <em>hear one calm parana chime</em> tied to your local sunrise, nothing feels
+            rushed—you might find yourself <em>tasting that first mindful sip of water</em>{' '}
+            at the true minute in quiet morning light. Free to download. Zero clutter.{' '}
+            <strong>Keep every promise whole</strong>.
           </p>
           <StoreBadges />
         </ScrollReveal>

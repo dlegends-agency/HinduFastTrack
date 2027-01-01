@@ -1,0 +1,24 @@
+# HinduFastTrack
+
+> Hindu vrat calendar, Ekadashi fasting guide, sunrise sankalp and sandhya reminders, and location-aware parana muhurat calculator for iOS and Android.
+
+- Site: https://hindufast.com
+- Contact: team@digitallegendsagency.com
+- Pricing: Free download on iOS and Android; optional in-app subscriptions managed via Apple App Store, Google Play, and RevenueCat.
+
+## Core Pages
+- [Home](https://hindufast.com/): Overview of HinduFastTrack features, vrat day timeline, fast types, FAQs, and mobile app download links.
+- [2027 Ekadashi & Vrat Calendar](https://hindufast.com/vrat-calendar): Monthly 2027 calendar covering all 25 Ekadashis and major Hindu fasting days (Maha Shivratri, Chaitra & Sharad Navratri, Janmashtami, Hartalika Teej, Karva Chauth, Diwali) with paksha and fast type.
+- [Hindu Fasting Guide](https://hindufast.com/fasting-guide): Permitted and avoided foods for Nirjala, Phalahar, Partial/Ekabhukt, and Navratri fasts, plus medical safety disclaimer.
+- [Blog & Vrat Guides](https://hindufast.com/blog): Guides on Ekadashi observance, Nirjala vs. Phalahar fasting, Navratri planning, taking sankalp, parana timing, and Hindu lunar calendar tithis.
+- [Contact](https://hindufast.com/contact): Support and inquiries via team@digitallegendsagency.com.
+- [Privacy Policy](https://hindufast.com/privacy-policy): Full SDK, backend, and AI (Google Gemini 2.5 Flash) data disclosure and account deletion instructions.
+- [Terms & Conditions](https://hindufast.com/terms-and-conditions): App usage terms, regional panchang variance note, and health disclaimer.
+
+## Blog Guides
+- [What Is Ekadashi and How to Observe It](https://hindufast.com/blog/what-is-ekadashi-and-how-to-observe-it)
+- [Nirjala vs Phalahar — Which Fast Is Right for You?](https://hindufast.com/blog/nirjala-vs-phalahar-which-fast-is-right)
+- [Navratri Fasting Guide for Busy Devotees](https://hindufast.com/blog/navratri-fasting-guide-for-busy-devotees)
+- [How to Take Sankalp Before a Vrat](https://hindufast.com/blog/how-to-take-sankalp-before-a-vrat)
+- [Understanding Parana: When to Break Your Fast](https://hindufast.com/blog/understanding-parana-when-to-break-your-fast)
+- [Hindu Lunar Calendar Basics for Vrat Days](https://hindufast.com/blog/hindu-lunar-calendar-basics-for-vrat-days)

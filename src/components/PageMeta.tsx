@@ -61,6 +61,7 @@ export default function PageMeta({
     document.title = title
 
     const canonical = absoluteUrl(path)
+    const isDefaultImage = !image
     const ogImage = image
       ? image.startsWith('http')
         ? image
@@ -76,8 +77,8 @@ export default function PageMeta({
     upsertMeta('property', 'og:description', description)
     upsertMeta('property', 'og:url', canonical)
     upsertMeta('property', 'og:image', ogImage)
-    upsertMeta('property', 'og:image:width', '1200')
-    upsertMeta('property', 'og:image:height', '630')
+    upsertMeta('property', 'og:image:width', isDefaultImage ? '1024' : '1536')
+    upsertMeta('property', 'og:image:height', isDefaultImage ? '826' : '1024')
     upsertMeta('property', 'og:locale', 'en_US')
 
     upsertMeta('name', 'twitter:card', 'summary_large_image')

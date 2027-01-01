@@ -1,6 +1,8 @@
 // Data disclosure for the HinduFastTrack app and this website.
 // Source of truth: the app's package.json / app.config.js and the shared backend
 // (AutophagyApp origin/main, checked 2026-12-22). Update this list when an SDK changes.
+import { CONTACT_EMAIL } from '../data/site'
+
 export default function AppDataDisclosure() {
   return (
     <>
@@ -86,7 +88,7 @@ export default function AppDataDisclosure() {
             </p>
             <p>
               For any other privacy question or request, email{' '}
-              <a href="mailto:support@hindufasttrack.com">support@hindufasttrack.com</a>.
+              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
             </p>
     </>
   )
