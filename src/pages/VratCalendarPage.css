@@ -170,6 +170,43 @@
   color: var(--gold);
 }
 
+.calendar-fast-type--navratri {
+  background: rgba(107, 63, 160, 0.18);
+  color: var(--saffron);
+}
+
+.calendar-panchang-note {
+  margin-top: 24px;
+  padding: 18px 22px;
+  background: var(--calc-panel-bg);
+  border: 1px solid var(--calc-panel-border);
+  border-radius: var(--radius-lg);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.calendar-panchang-note strong {
+  color: var(--text-primary);
+}
+
+.calendar-crosslinks {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+}
+
+.calendar-crosslinks a {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--saffron-bright);
+}
+
+.calendar-crosslinks a:hover {
+  opacity: 0.8;
+}
+
 .calendar-empty {
   text-align: center;
   padding: 48px 24px;

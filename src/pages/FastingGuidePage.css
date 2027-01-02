@@ -159,6 +159,23 @@
   color: var(--text-primary);
 }
 
+.guide-crosslinks {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+}
+
+.guide-crosslinks a {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--saffron-bright);
+}
+
+.guide-crosslinks a:hover {
+  opacity: 0.8;
+}
+
 @media (max-width: 640px) {
   .guide-columns {
     grid-template-columns: 1fr;

@@ -10,33 +10,39 @@ export type PageMetaEntry = {
 
 export const pageMeta = {
   home: {
-    title: 'HinduFastTrack – Ekadashi Vrat Calendar & Fasting Tracker',
+    title: 'HinduFastTrack: Ekadashi Vrat Calendar & Fasting Tracker',
     description:
-      'Never miss Ekadashi, Navratri, or Pradosh. Track every Hindu vrat, fast type, reminders, and parana times with HinduFastTrack.',
+      'Tired of realizing at noon you missed Ekadashi? As you check your local parana window here, you can keep every sacred vow free on iOS and Android.',
     path: '/',
   },
   vratCalendar: {
-    title: 'Ekadashi & Vrat Calendar 2026 | HinduFastTrack',
+    title: '2027 Ekadashi & Vrat Calendar | HinduFastTrack',
     description:
-      'Browse the 2026 Hindu vrat calendar by month — Ekadashi, Pradosh, Navratri, and festival fasts. Plan sankalp and parana with clear dates.',
+      'Stop guessing tithi dates from scattered charts. When you open this 2027 Ekadashi & Vrat Calendar, you can mark every fast day and keep your sacred rhythm steady.',
     path: '/vrat-calendar',
   },
   fastingGuide: {
     title: 'Nirjala vs Phalahar Fasting Guide | HinduFastTrack',
     description:
-      'Learn nirjala, phalahar, and other Hindu fast rules. Know what to eat, what to avoid, and which vrats follow each fasting style.',
+      'Unsure what breaks a vrat? When you review every sankalp, phalahar, and nirjala rule here, you can honor your devotion with calm certainty from dawn to parana.',
     path: '/fasting-guide',
+  },
+  paranaCalculator: {
+    title: '2027 Ekadashi Parana Time Calculator | HinduFastTrack',
+    description:
+      'Fear breaking Ekadashi a minute too early? As you pick your city below, find your local sunrise and parana window—and keep every 2027 vrat whole.',
+    path: '/tools/parana-calculator',
   },
   blog: {
     title: 'Ekadashi & Vrat Guides | HinduFastTrack Blog',
     description:
-      'Practical guides on Ekadashi fasting, sankalp, parana timing, nirjala vs phalahar, and the Hindu lunar calendar for devotees.',
+      'Devotion fades when calendars feel scattered. As you read these clear tithi, sankalp, and parana guides, you can reclaim a steady sacred practice every month.',
     path: '/blog',
   },
   contact: {
-    title: 'Contact HinduFastTrack Support',
+    title: 'Contact HinduFastTrack | Vrat Support & Help',
     description:
-      'Need help with HinduFastTrack, vrat tracking, or your account? Email support — we typically reply within 1–2 business days.',
+      'Got a question about vrat dates, parana windows, or your account? When you message our team today, you can keep your family practice running smoothly.',
     path: '/contact',
   },
   privacy: {
@@ -55,6 +61,13 @@ export const pageMeta = {
     title: 'SEO & Site Audit Report | HinduFastTrack',
     description: 'Internal SEO and site audit report for HinduFastTrack / Hindu Fast.',
     path: '/report-audit',
+    noindex: true,
+  },
+  notFound: {
+    title: 'Page Not Found | HinduFastTrack',
+    description:
+      'The page you requested could not be found on HinduFastTrack. Explore our 2027 Ekadashi calendar, fasting guide, or blog.',
+    path: '/404',
     noindex: true,
   },
 } as const satisfies Record<string, PageMetaEntry>

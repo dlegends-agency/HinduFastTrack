@@ -15,8 +15,8 @@ const floatingCards: FloatingCard[] = [
     content: (
       <>
         <span className="float-label">Next Vrat</span>
-        <strong>Ekadashi</strong>
-        <span className="float-sub">Aug 12 · Phalahar</span>
+        <strong>Saphala Ekadashi</strong>
+        <span className="float-sub">Jan 3 · Phalahar</span>
       </>
     ),
   },
@@ -90,12 +90,17 @@ export default function Hero() {
 
       <div className="hero-content">
         <h1 className="hero-title">
-          <span className="hero-title-line">Never Miss Ekadashi</span>
-          <span className="hero-title-line hero-title-accent">or Any Sacred Vrat Again.</span>
+          <span className="hero-title-line">Never Miss Ekadashi.</span>
+          <span className="hero-title-line hero-title-accent">
+            Wake Up Serene Before Sunrise.
+          </span>
         </h1>
         <p className="hero-subtitle">
-          Track Hindu fasting days — Ekadashi, Navratri, Pradosh, Karva Chauth, and more.
-          Know your fast type, get reminder schedules, and stay consistent with spiritual fasting.
+          It feels like another month slips by when you smell morning chai and realize
+          you quietly broke your Ekadashi vow. When you <em>open HinduFastTrack</em> before
+          dawn, your local tithi, fast type, and parana window meet you in one calm
+          glance. Free on iOS and Android—<em>take back your sunrise</em> and{' '}
+          <strong>keep every promise whole</strong>.
         </p>
 
         <div className="hero-actions">

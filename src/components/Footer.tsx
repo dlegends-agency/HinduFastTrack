@@ -12,6 +12,7 @@ const footerLinks: Record<string, FooterLinkItem[]> = {
     { label: 'Vrat Tracker', href: '/#features' },
     { label: 'Download App', href: '/#download' },
     { label: 'Vrat Calendar', to: '/vrat-calendar' },
+    { label: 'Parana Calculator', to: '/tools/parana-calculator' },
     { label: 'Fasting Guide', to: '/fasting-guide' },
   ],
   explore: [

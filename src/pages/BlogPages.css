@@ -133,6 +133,21 @@
   gap: 16px;
 }
 
+.blog-post-related {
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--card-border);
+}
+
+.blog-post-related a {
+  color: var(--saffron-bright);
+  font-weight: 600;
+}
+
+.blog-post-related a:hover {
+  opacity: 0.85;
+}
+
 .blog-post-nav a {
   font-size: 0.875rem;
   font-weight: 600;

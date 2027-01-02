@@ -10,9 +10,8 @@
 
 @media (min-width: 901px) {
   .hero {
-    height: 100dvh;
+    min-height: 100svh;
     min-height: 100dvh;
-    max-height: 100dvh;
     padding: 112px 24px 0;
     justify-content: flex-start;
     box-sizing: border-box;
@@ -228,22 +227,19 @@
   }
 
   .hero-phones-clip {
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
+    position: relative;
     width: 100%;
-    max-width: none;
-    height: clamp(360px, 46vh, 560px);
-    margin: 0;
+    max-width: 920px;
+    height: clamp(320px, 42vh, 480px);
+    margin: auto auto 0;
     align-items: flex-start;
     animation: heroPhoneEnter 1s cubic-bezier(0.22, 1, 0.36, 1) 0.25s both;
   }
 
   .hero-phones-mockup {
-    width: min(72vw, 760px);
+    width: min(72vw, 720px);
     max-width: none;
-    transform: translateY(64px);
+    transform: translateY(24px);
   }
 }
 

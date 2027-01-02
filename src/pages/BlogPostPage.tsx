@@ -2,7 +2,7 @@ import { Link, Navigate, useParams } from 'react-router-dom'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 import PageMeta from '../components/PageMeta'
-import { getPostBySlug } from '../data/blogPosts'
+import { blogPosts, getPostBySlug } from '../data/blogPosts'
 import { blogPageMeta, pageMeta } from '../data/pageMeta'
 import { blogPostSchema } from '../data/schema'
 import './BlogPages.css'
@@ -25,6 +25,8 @@ export default function BlogPostPage() {
       </>
     )
   }
+
+  const relatedPosts = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 2)
 
   return (
     <>
@@ -69,6 +71,25 @@ export default function BlogPostPage() {
                 )}
               </section>
             ))}
+
+            <aside className="blog-post-related" aria-label="Continue your vrat practice">
+              <h2>Continue Your Vrat Practice</h2>
+              <p>
+                Put this guide into action before the next tithi begins. Open the{' '}
+                <Link to="/vrat-calendar">2027 Ekadashi &amp; Vrat Calendar</Link> to mark
+                upcoming fasting dates, estimate your sunrise window with the{' '}
+                <Link to="/tools/parana-calculator">Parana Time Calculator</Link>, or check the{' '}
+                <Link to="/fasting-guide">Nirjala &amp; Phalahar Fasting Guide</Link> for
+                permitted foods and medical safety notes.
+              </p>
+              <ul>
+                {relatedPosts.map((related) => (
+                  <li key={related.slug}>
+                    <Link to={`/blog/${related.slug}`}>{related.title}</Link>
+                  </li>
+                ))}
+              </ul>
+            </aside>
           </article>
 
           <div className="blog-post-nav">

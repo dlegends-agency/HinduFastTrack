@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 import ScrollReveal, { ScrollRevealGroup } from '../components/ScrollReveal'
@@ -76,11 +77,16 @@ export default function FastingGuidePage() {
         <section className="guide-hero">
           <div className="container">
             <ScrollReveal>
-              <span className="section-label">Fasting Guide</span>
-              <h1>Understanding Hindu Fast Types</h1>
+              <span className="section-label">Hindu Fasting Guide</span>
+              <h1>
+                Afraid One Wrong Bite Will Undo Your Vrat? <em>Master Every Fast Rule</em> With Peace
+              </h1>
               <p className="guide-hero-desc">
-                Each vrat has its own rules. This guide explains the most common fast types —
-                what is permitted, what to avoid, and which vrats they apply to.
+                You&apos;re probably thinking one mistaken sip of tea or forgotten rule means you
+                failed God and wasted the day. It feels lonely sitting at the kitchen table
+                smelling warm spices, unsure what honors your fast. Here&apos;s the good news:
+                as you <em>learn each sankalp and food rule</em> below, you see clear phalahar
+                and nirjala choices at a glance and <strong>fast with devotion, not doubt</strong>.
               </p>
             </ScrollReveal>
           </div>
@@ -129,11 +135,25 @@ export default function FastingGuidePage() {
 
           <ScrollReveal className="guide-note" delay={200}>
             <p>
-              <strong>Note:</strong> Fasting traditions vary by region, sampradaya, and family custom.
-              HinduFastTrack provides general guidance — consult your local panchang and spiritual advisor
-              for observances specific to your tradition.
+              <strong>Health &amp; Tradition Note:</strong> This guide is for devotional and
+              informational reference only and is <strong>not medical advice</strong>. Talk to
+              your doctor before fasting—especially before strict <em>nirjala</em> fasts or if
+              you are pregnant, nursing, elderly, or managing diabetes or prescription
+              medication. Fasting traditions also vary by region and sampradaya; consult your
+              local panchang and spiritual advisor for customs specific to your family.
             </p>
           </ScrollReveal>
+
+          <div className="guide-crosslinks">
+            <Link to="/tools/parana-calculator">Calculate Your Local Parana Window →</Link>
+            <Link to="/vrat-calendar">Browse the 2027 Ekadashi &amp; Vrat Calendar →</Link>
+            <Link to="/blog/nirjala-vs-phalahar-which-fast-is-right">
+              Nirjala vs. Phalahar Deep Dive →
+            </Link>
+            <Link to="/blog/how-to-take-sankalp-before-a-vrat">
+              How to Take Sankalp Before a Vrat →
+            </Link>
+          </div>
         </section>
       </div>
       <Footer />

@@ -1,5 +1,6 @@
 import { faqs } from './faqs'
 import { blogPosts } from './blogPosts'
+import { paranaFaqs } from '../utils/paranaCalculator'
 import { CONTACT_EMAIL, SITE_NAME, SITE_URL } from './site'
 import { absoluteUrl, pageMeta } from './pageMeta'
 
@@ -160,6 +161,55 @@ export function toolPageSchema(opts: {
     breadcrumbNode([
       { name: 'Home', url: absoluteUrl('/') },
       { name: opts.name, url },
+    ]),
+  ])
+}
+
+export function paranaCalculatorSchema(): JsonLd {
+  const path = pageMeta.paranaCalculator.path
+  const url = absoluteUrl(path)
+  return graph([
+    orgNode(),
+    websiteNode(),
+    webPageNode({
+      path,
+      name: pageMeta.paranaCalculator.title,
+      description: pageMeta.paranaCalculator.description,
+    }),
+    {
+      '@type': 'WebApplication',
+      '@id': `${url}#webapp`,
+      name: '2027 Ekadashi Parana Time Calculator',
+      url,
+      description: pageMeta.paranaCalculator.description,
+      applicationCategory: 'LifestyleApplication',
+      operatingSystem: 'Web',
+      browserRequirements: 'Requires JavaScript',
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'USD',
+      },
+      isPartOf: { '@id': `${SITE_URL}/#website` },
+      provider: { '@id': `${SITE_URL}/#organization` },
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${url}#faq`,
+      url: `${url}#faq`,
+      mainEntity: paranaFaqs.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a,
+        },
+      })),
+      isPartOf: { '@id': `${url}#webpage` },
+    },
+    breadcrumbNode([
+      { name: 'Home', url: absoluteUrl('/') },
+      { name: 'Parana Time Calculator', url },
     ]),
   ])
 }
