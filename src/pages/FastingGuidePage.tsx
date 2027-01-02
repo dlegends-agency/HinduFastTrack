@@ -145,6 +145,7 @@ export default function FastingGuidePage() {
           </ScrollReveal>
 
           <div className="guide-crosslinks">
+            <Link to="/tools/parana-calculator">Calculate Your Local Parana Window →</Link>
             <Link to="/vrat-calendar">Browse the 2027 Ekadashi &amp; Vrat Calendar →</Link>
             <Link to="/blog/nirjala-vs-phalahar-which-fast-is-right">
               Nirjala vs. Phalahar Deep Dive →

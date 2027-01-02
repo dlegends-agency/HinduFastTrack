@@ -77,7 +77,8 @@ export default function BlogPostPage() {
               <p>
                 Put this guide into action before the next tithi begins. Open the{' '}
                 <Link to="/vrat-calendar">2027 Ekadashi &amp; Vrat Calendar</Link> to mark
-                upcoming fasting dates, or check the{' '}
+                upcoming fasting dates, estimate your sunrise window with the{' '}
+                <Link to="/tools/parana-calculator">Parana Time Calculator</Link>, or check the{' '}
                 <Link to="/fasting-guide">Nirjala &amp; Phalahar Fasting Guide</Link> for
                 permitted foods and medical safety notes.
               </p>

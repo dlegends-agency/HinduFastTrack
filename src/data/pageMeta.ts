@@ -27,6 +27,12 @@ export const pageMeta = {
       'Unsure what breaks a vrat? When you review every sankalp, phalahar, and nirjala rule here, you can honor your devotion with calm certainty from dawn to parana.',
     path: '/fasting-guide',
   },
+  paranaCalculator: {
+    title: '2027 Ekadashi Parana Time Calculator | HinduFastTrack',
+    description:
+      'Fear breaking Ekadashi a minute too early? As you pick your city below, find your local sunrise and parana window—and keep every 2027 vrat whole.',
+    path: '/tools/parana-calculator',
+  },
   blog: {
     title: 'Ekadashi & Vrat Guides | HinduFastTrack Blog',
     description:

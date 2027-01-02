@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { Link } from 'react-router-dom'
 import ScrollReveal, { ScrollRevealText } from './ScrollReveal'
 import './VratTimeline.css'
 
@@ -214,7 +215,10 @@ export default function VratTimeline() {
           </div>
 
           <p className="timeline-hint">
-            Auto-advances every 5 seconds · Tap a stage to jump
+            Auto-advances every 5 seconds · Tap a stage to jump ·{' '}
+            <Link to="/tools/parana-calculator" style={{ textDecoration: 'underline' }}>
+              Calculate your city&apos;s parana window
+            </Link>
           </p>
         </ScrollReveal>
       </div>

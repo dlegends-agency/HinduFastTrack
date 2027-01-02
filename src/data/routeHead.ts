@@ -5,6 +5,7 @@ import {
   blogPostSchema,
   contactSchema,
   homeSchema,
+  paranaCalculatorSchema,
   toolPageSchema,
   webPageSchema,
   type JsonLd,
@@ -28,6 +29,7 @@ export function getPrerenderPaths(): string[] {
     '/',
     '/vrat-calendar',
     '/fasting-guide',
+    '/tools/parana-calculator',
     '/blog',
     ...Object.keys(blogPageMeta).map((slug) => `/blog/${slug}`),
     '/contact',
@@ -96,6 +98,12 @@ export function getRouteHead(pathname: string): RouteHead {
         title: pageMeta.fastingGuide.title,
         description: pageMeta.fastingGuide.description,
       }),
+    })
+  }
+  if (clean === '/tools/parana-calculator') {
+    return makeHead({
+      ...pageMeta.paranaCalculator,
+      jsonLd: paranaCalculatorSchema(),
     })
   }
   if (clean === '/blog') {

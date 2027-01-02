@@ -49,7 +49,7 @@
   3. Fix dead `support@hindufasttrack.com` in `AppDataDisclosure.tsx` and `ReportAuditPage.tsx` -> `team@digitallegendsagency.com`.
   4. Add contextual internal links on every blog post (`BlogPostPage.tsx`) pointing to `/vrat-calendar`, `/fasting-guide`, and related guides.
 
-### 6. Build Interactive Parana Time Calculator Web Tool
+### 6. [SHIPPING 2027-01-01] Build Interactive Parana Time Calculator Web Tool
 - **Query:** `parana time calculator`
 - **Target URL:** `https://hindufast.com/tools/parana-calculator`
 - **Exact Fix:** Build a free client-side calculator where devotees pick their city/timezone and tradition (Smarta/Vaishnava) to estimate sunrise, Hari Vasara, and Parana window, with `WebApplication` + `FAQPage` JSON-LD and BTB app-reminder CTA.

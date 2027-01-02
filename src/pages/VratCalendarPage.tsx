@@ -111,6 +111,7 @@ export default function VratCalendarPage() {
             </p>
 
             <div className="calendar-crosslinks">
+              <Link to="/tools/parana-calculator">Calculate Your Local Parana Window →</Link>
               <Link to="/fasting-guide">Read the Nirjala &amp; Phalahar Fasting Guide →</Link>
               <Link to="/blog/understanding-parana-when-to-break-your-fast">
                 How Parana Timing Works →
